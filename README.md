@@ -8,12 +8,6 @@
 ## Deskripsi
 Program Java berbasis console untuk menghitung biaya sewa mobil dan motor dengan menerapkan abstract class, subclass, abstract method, dan polymorphism.
 
-## Class
-- `Kendaraan`: abstract class dengan atribut private `platNomor`, `merk`, dan `tarifPerHari`; constructor, getter, method `tampilkanInfo()`, serta abstract method `hitungBiayaSewa(int hari)`.
-- `Mobil`: turunan `Kendaraan`. Jika memakai sopir, biaya ditambah Rp150.000 per hari.
-- `Motor`: turunan `Kendaraan`. Mendapat diskon 10% jika disewa minimal 3 hari.
-- `Main`: membuat objek, menyimpannya dalam `ArrayList<Kendaraan>`, lalu menghitung biaya menggunakan perulangan.
-
 ## Pertanyaan Analisis
 
 ### 1. Mengapa class Kendaraan dibuat abstract? Apa yang terjadi jika Anda menulis `new Kendaraan(...)`?
