@@ -23,4 +23,5 @@ Class `Kendaraan` dibuat abstract karena merupakan class umum yang menjadi dasar
 Mobil dan Motor dapat disimpan dalam satu list karena keduanya merupakan turunan dari Kendaraan. Dengan demikian, program dapat mengelola berbagai jenis kendaraan melalui satu list, melakukan perulangan, dan memanggil method yang sama. Method `hitungBiayaSewa()` akan menjalankan perhitungan sesuai jenis objeknya. Hal ini menerapkan polymorphism dan membuat pengelolaan data lebih sederhana.
 
 ## Screenshot Output
+<img width="683" height="405" alt="image" src="https://github.com/user-attachments/assets/22732f4d-36b4-4272-a53f-5d88c322a053" />
 
